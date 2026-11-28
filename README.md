@@ -46,4 +46,3 @@ Compare the seven aggregate CSV files in `run1` and `run2`, and compare their `m
 ## Data-use and repository scope
 
 The raw workbooks, processed row-level tables, fitted model files, and notebooks with embedded workbook outputs are intentionally excluded from this repository. Keep source data local and follow the coursework scenario-pack terms. The self-contained reproduction script and aggregated, report-ready outputs are provided so a reviewer can inspect the method without receiving restricted records.
-

@@ -1,0 +1,21 @@
+# Source workbooks and all derived row-level data are kept local.
+data/raw/
+data/processed/
+models/
+
+# The analysis notebooks contain embedded outputs from restricted workbooks.
+notebooks/
+.ipynb_checkpoints/
+
+# Reproduction runs contain local manifests and detailed outputs; the public
+# repository keeps the compact comparison report under results/tables instead.
+results/reproducibility/
+
+# Local Python and editor artifacts.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+*.reget.tmp

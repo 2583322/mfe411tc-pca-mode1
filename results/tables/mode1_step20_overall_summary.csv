@@ -1,0 +1,10 @@
+metric,value,definition
+fault_runs_scored,210.0,runs
+fault_types_scored,21.0,types
+runs_per_fault_type,10.0,runs
+macro_mean_combined_alarm_rate,0.4865294526787459,fraction; mean of fault-type mean run rates
+pooled_combined_alarm_rate,0.4870617142389123,fraction; pooled alarm samples / pooled samples
+median_of_fault_type_median_sustained_delay,123.99999999999999,minutes; sustained means 3 consecutive alarms
+normal_validation_T2_alarm_rate,0.07487520798668885,fraction
+normal_validation_Q_SPE_alarm_rate,0.029950083194675542,fraction
+assumed_fault_onset,8.0,hours; scenario-specific onset was not independently verified
