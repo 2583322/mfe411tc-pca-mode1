@@ -30,6 +30,10 @@ python scripts/reproduce_pipeline.py --output-dir results/reproducibility/run2
 
 Compare the seven aggregate CSV files in `run1` and `run2`, and compare their `manifest.json` input checksums. The recorded verification in `results/tables/reproducibility_check.md` reports that both independent runs scored all 210 workbooks, selected 35 PCs, produced identical input manifests and matching aggregate tables (comparison tolerance: `rtol=1e-8`, `atol=1e-11`).
 
+## Environment note
+
+For reproduction, create a fresh Python environment and install the pinned dependencies listed above. During local testing, the pre-existing `mfe411` Conda environment terminated during a NumPy linear-algebra operation. The successful verification environment and package versions are recorded in `results/tables/reproducibility_check.md`.
+
 ## Results
 
 - `results/tables/mode1_step20_overall_summary.csv` and `mode1_step20_by_fault_type.csv` contain Step 20 summary tables.
@@ -41,7 +45,6 @@ Compare the seven aggregate CSV files in `run1` and `run2`, and compare their `m
 
 - Detection-delay calculations use a fault onset assumption of 8.0 h and define sustained detection as three consecutive alarm samples. Confirm the onset convention against the selected scenario documentation before treating delays as ground truth.
 - Alarm fractions are monitoring rates, not classification accuracy; row-level fault/no-fault labels are unavailable.
-- A fresh Python environment is recommended. The original local `mfe411` Conda environment was observed to crash during NumPy/SciPy linear algebra operations.
 
 ## Data-use and repository scope
 
